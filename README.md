@@ -1,6 +1,7 @@
+
 # Closed-Loop DC Motor Speed Controller (Teensy 4.0)
 
-![Breadboard and motor test rig](docs/hardware_setup.jpg)
+https://github.com/user-attachments/assets/50df09da-8580-4801-b647-08a38ccb4127
 
 A real-time, closed-loop PI speed controller for a 6 V brushed DC gearmotor, built on a Teensy 4.0. The system reads an analogue speed demand from a potentiometer, measures shaft speed with an optical slotted encoder, and computes the PWM duty cycle using a discrete 50 Hz PI controller with static-friction compensation and anti-windup. The motor is driven by a low-side MOSFET power stage running 20 kHz PWM.
 
