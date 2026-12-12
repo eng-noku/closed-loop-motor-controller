@@ -84,7 +84,7 @@ Oscilloscope verification confirmed a clean 0–3.23 V square-wave encoder signa
 ### Closed-Loop Tracking
 Serial Plotter step tests showed smooth acceleration under slew-rate limiting, no visible overshoot when settling under PI feedback, and a reliable zero-speed cutoff below the 0.04 V deadband.
 
-![Set RPM vs Actual RPM step response](docs/serial_plotter_response.png)
+![Set RPM vs Actual RPM step response](docs/serial_plotter.jpg)
 
 <!-- TODO: add measured numbers, e.g. settling time, steady-state error, speed range, and your Kp / Ki values -->
 
