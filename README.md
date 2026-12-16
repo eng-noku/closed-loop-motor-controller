@@ -79,7 +79,7 @@ Displays live Set RPM, Actual RPM and PWM duty cycle on a 16x2 I2C LCD (Waveshar
 ### Signal Conditioning
 Oscilloscope verification confirmed a clean 0–3.23 V square-wave encoder signal at Pin 22, with minimal switching noise coupling from the 20 kHz motor drive.
 
-![Conditioned encoder signal on oscilloscope](docs/oscilloscope_encoder.png)
+![Conditioned encoder signal on oscilloscope](docs/oscilloscope_encoder.png.jpeg)
 
 ### Closed-Loop Tracking
 Serial Plotter capture during external shaft loading at a constant ~1,480 RPM setpoint (Set_RPM, orange). When mechanical friction stalls the rotor for longer than 250 ms, the stoppage timeout resets Act_RPM (green) to 0 RPM while the PI controller ramps PWM duty cycle (yellow) upward to restore rotation, recovering cleanly once the load is released.
