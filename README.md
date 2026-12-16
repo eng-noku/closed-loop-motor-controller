@@ -77,7 +77,7 @@ Displays live Set RPM, Actual RPM and PWM duty cycle on a 16x2 I2C LCD (Waveshar
 ## Validation and Results
 
 ### Signal Conditioning
-Oscilloscope verification confirmed a clean 0–3.23 V square-wave encoder signal at Pin 22, with minimal switching noise coupling from the 20 kHz motor drive.
+Oscilloscope capture of the raw optical encoder waveform (SENS_OUT, Channel 1) at 8.65 Hz (~519 RPM), confirming a clean 2.6 V peak-to-peak square-wave pulse train (0 V to -2.6 V, triggered at -1.73 V) prior to 3.3 V PNP level-shifting.
 
 ![Conditioned encoder signal on oscilloscope](docs/oscilloscope_encoder.png.jpeg)
 
