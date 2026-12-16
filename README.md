@@ -82,7 +82,7 @@ Oscilloscope verification confirmed a clean 0–3.23 V square-wave encoder signa
 ![Conditioned encoder signal on oscilloscope](docs/oscilloscope_encoder.png)
 
 ### Closed-Loop Tracking
-Serial Plotter step tests showed smooth acceleration under slew-rate limiting, no visible overshoot when settling under PI feedback, and a reliable zero-speed cutoff below the 0.04 V deadband.
+Serial Plotter capture during external shaft loading at a constant ~1,480 RPM setpoint (Set_RPM, orange). When mechanical friction stalls the rotor for longer than 250 ms, the stoppage timeout resets Act_RPM (green) to 0 RPM while the PI controller ramps PWM duty cycle (yellow) upward to restore rotation, recovering cleanly once the load is released.
 
 ![Set RPM vs Actual RPM step response](docs/serial_plotter.jpg)
 
